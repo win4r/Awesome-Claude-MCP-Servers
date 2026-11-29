@@ -38,6 +38,7 @@
 - [exa-labs/exa-mcp-server](https://github.com/exa-labs/exa-mcp-server) 🏆 📱 ☁️ - 使用 Exa AI 搜索 API 的实时网络搜索
 - [@modelcontextprotocol/server-brave-search](https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search) 📱 ☁️ - 通过 Brave 搜索 API 进行网络搜索
 - [ac3xx/mcp-servers-kagi](https://github.com/ac3xx/mcp-servers-kagi) 📱 ☁️ - Kagi 搜索引擎集成
+- [keenableai/keenable-mcp](https://github.com/keenableai/keenable-mcp) 🏆 📱 ☁️ - 通过 Keenable API 进行网络搜索，并将页面提取为干净的 Markdown
 - [blazickjp/arxiv-mcp-server](https://github.com/blazickjp/arxiv-mcp-server) 🐍 ☁️ - 通过 ArXiv 搜索研究论文
 
 ### 数据库 🗄️

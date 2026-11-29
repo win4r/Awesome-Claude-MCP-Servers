@@ -39,6 +39,7 @@ Access real-time web information and specialized search capabilities.
 - [exa-labs/exa-mcp-server](https://github.com/exa-labs/exa-mcp-server) 🏆 📱 ☁️ - Real-time web search using Exa AI Search API
 - [@modelcontextprotocol/server-brave-search](https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search) 📱 ☁️ - Web search via Brave's Search API
 - [ac3xx/mcp-servers-kagi](https://github.com/ac3xx/mcp-servers-kagi) 📱 ☁️ - Integration with Kagi search engine
+- [keenableai/keenable-mcp](https://github.com/keenableai/keenable-mcp) 🏆 📱 ☁️ - Web search and page fetch as clean markdown via the Keenable API
 - [blazickjp/arxiv-mcp-server](https://github.com/blazickjp/arxiv-mcp-server) 🐍 ☁️ - Research paper search through ArXiv
 
 ### Databases 🗄️
