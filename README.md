@@ -104,6 +104,7 @@ Specialized tools for specific platforms and use cases.
 - [@modelcontextprotocol/server-everything](https://github.com/modelcontextprotocol/servers/tree/main/src/everything) 📱 🏠 - Comprehensive MCP feature testing
 - [calclavia/mcp-obsidian](https://github.com/calclavia/mcp-obsidian) 📱 🏠 - Obsidian vault integration
 - [rusiaaman/wcgw](https://github.com/rusiaaman/wcgw/blob/main/src/wcgw/client/mcp_server/Readme.md) 🐍 🏠 - Shell execution and computer control
+- [kitedotnew/kite-agent-plugins](https://github.com/kitedotnew/kite-agent-plugins) 📱 ☁️ - Kite design canvas: hosted remote MCP (`https://kite.new/api/mcp`) that lets Claude create and edit real design layers (frames, text, components, auto layout) in a shared file
 
 ## Community Resources
 
