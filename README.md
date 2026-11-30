@@ -93,6 +93,7 @@ Track application performance and errors.
 ### Frameworks 🛠️
 Tools for building and extending MCP capabilities.
 
+- [z99wE/soloknuckle](https://github.com/z99wE/soloknuckle) 📱 🏠 - Local production-hygiene gate: secret scanning, command firewall, mutation and flaky-test checks.
 - [Genkit MCP](https://github.com/firebase/genkit/tree/main/js/plugins/mcp) 📱 - Integration between Genkit and MCP
 - [@modelcontextprotocol/server-langchain](https://github.com/rectalogic/langchain-mcp) 🐍 - LangChain integration for MCP tools
 - [mark3labs/mcp-go](https://github.com/mark3labs/mcp-go) 🏃 - Go SDK for MCP development
