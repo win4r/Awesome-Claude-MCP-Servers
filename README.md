@@ -104,6 +104,7 @@ Specialized tools for specific platforms and use cases.
 - [@modelcontextprotocol/server-everything](https://github.com/modelcontextprotocol/servers/tree/main/src/everything) 📱 🏠 - Comprehensive MCP feature testing
 - [calclavia/mcp-obsidian](https://github.com/calclavia/mcp-obsidian) 📱 🏠 - Obsidian vault integration
 - [rusiaaman/wcgw](https://github.com/rusiaaman/wcgw/blob/main/src/wcgw/client/mcp_server/Readme.md) 🐍 🏠 - Shell execution and computer control
+- [theluckystrike/mcpstamp-check](https://github.com/theluckystrike/mcpstamp-check) ☁️ - Open-source MCP server audit and readiness checker with free keyless Streamable HTTP endpoint (`https://mcp.zovo.one/stamp/mcp`) and web checker (`https://www.mcpstamp.com/check/`)
 
 ## Community Resources
 
