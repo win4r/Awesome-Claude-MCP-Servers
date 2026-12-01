@@ -53,6 +53,7 @@ Query and analyze data while maintaining security.
 Maintain context and information across sessions.
 
 - [@modelcontextprotocol/server-memory](https://github.com/modelcontextprotocol/servers/tree/main/src/memory) 📱 🏠 - Knowledge graph-based persistent memory system
+- [MIND](https://github.com/theastraway/mind-mcp-server) 📱 ☁️ - Hosted personal knowledge-graph memory shared across Claude Code, Claude Desktop and other MCP clients, via a remote endpoint (OAuth) or a local stdio package
 
 ### Version Control 📊
 Manage code repositories and development workflows.
