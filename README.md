@@ -54,6 +54,8 @@ Maintain context and information across sessions.
 
 - [@modelcontextprotocol/server-memory](https://github.com/modelcontextprotocol/servers/tree/main/src/memory) 📱 🏠 - Knowledge graph-based persistent memory system
 
+- [HumanPen MCP](https://github.com/humanpen/humanpen-mcp) 📱 ☁️ - Academic document rewriting, translation, citation formatting, and condensation via a credit-based cloud service
+
 ### Version Control 📊
 Manage code repositories and development workflows.
 
