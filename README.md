@@ -104,6 +104,7 @@ Specialized tools for specific platforms and use cases.
 - [@modelcontextprotocol/server-everything](https://github.com/modelcontextprotocol/servers/tree/main/src/everything) 📱 🏠 - Comprehensive MCP feature testing
 - [calclavia/mcp-obsidian](https://github.com/calclavia/mcp-obsidian) 📱 🏠 - Obsidian vault integration
 - [rusiaaman/wcgw](https://github.com/rusiaaman/wcgw/blob/main/src/wcgw/client/mcp_server/Readme.md) 🐍 🏠 - Shell execution and computer control
+- [jackche8/antigravity-mcp](https://github.com/jackche8/antigravity-mcp) 🐍 🏠 - Strictly project-isolated Agent Hub, bilingual EN/ZH Web Console, zero-dependency Python SDK, and 4-tool OP stdio MCP bridge (`agent`, `session`, `mcp`, `hub`) for orchestrating persistent Google Antigravity CLI (`agy`) agents from Claude
 
 ## Community Resources
 
