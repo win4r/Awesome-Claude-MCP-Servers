@@ -65,6 +65,7 @@ Manage code repositories and development workflows.
 Interact with cloud infrastructure services.
 
 - [Cloudflare MCP Server](https://github.com/cloudflare/mcp-server-cloudflare) 🏆 📱 ☁️ - Access to Cloudflare services including Workers and KV
+- [CloudGPU MCP](https://github.com/cloudgpu-app/cloudgpu-mcp) 🏆 📱 ☁️ - GPU rental (per-minute billing, stops when destroyed) and an OpenAI-compatible model API on one balance ([docs](https://cloudgpu.app/docs/mcp?utm_source=github&utm_medium=github&utm_campaign=v4))
 
 ### Communication 💬
 Integrate with team communication platforms.
