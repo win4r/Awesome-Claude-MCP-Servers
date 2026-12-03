@@ -64,6 +64,7 @@
 与云基础设施服务交互。
 
 - [Cloudflare MCP Server](https://github.com/cloudflare/mcp-server-cloudflare) 🏆 📱 ☁️ - 访问 Cloudflare 服务，包括 Workers 和 KV
+- [CloudGPU MCP](https://github.com/cloudgpu-app/cloudgpu-mcp) 🏆 📱 ☁️ - GPU 租用（按分钟计费，销毁即停止计费）与 OpenAI 兼容模型 API 共用同一余额（[文档](https://cloudgpu.app/docs/mcp?utm_source=github&utm_medium=github&utm_campaign=v4)）
 
 ### 通信 💬
 集成团队通信平台。
