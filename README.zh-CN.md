@@ -99,6 +99,7 @@
 ### 集成工具 🔧
 针对特定平台和用例的专用工具。
 
+- [SocialMediaScraper MCP](https://github.com/aistudio12/socialmediascraper-mcp-node) 🏠 - 本地 JavaScript stdio 服务器，用四个工具检索197项固定快照目录、检查参数并预览未发送请求；付费提取默认关闭（预算0），须自备预付费 API 密钥并显式开启（[文档](https://socialmediascraper.org/docs/)、[定价](https://socialmediascraper.org/pricing/)）。
 - [pierrebrunelle/mcp-server-openai](https://github.com/pierrebrunelle/mcp-server-openai) 🐍 ☁️ - OpenAI 模型集成
 - [@modelcontextprotocol/server-everything](https://github.com/modelcontextprotocol/servers/tree/main/src/everything) 📱 🏠 - 全面的 MCP 功能测试
 - [calclavia/mcp-obsidian](https://github.com/calclavia/mcp-obsidian) 📱 🏠 - Obsidian 知识库集成
