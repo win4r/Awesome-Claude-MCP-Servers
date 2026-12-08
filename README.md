@@ -65,6 +65,7 @@ Manage code repositories and development workflows.
 Interact with cloud infrastructure services.
 
 - [Cloudflare MCP Server](https://github.com/cloudflare/mcp-server-cloudflare) 🏆 📱 ☁️ - Access to Cloudflare services including Workers and KV
+- [OLEG x402 Audit Tools](https://github.com/foredstudio/oleg-x402-tools) ☁️ - Remote MCP server (`https://x402.fored.id/mcp`) with 81 tools (41 paid Base USDC x402 APIs + 40 free previews) for DNS/TLS, HTTP security headers, X.509 certificates, OpenAPI linting, RDAP, email anti-spoofing, and supply-chain audits
 
 ### Communication 💬
 Integrate with team communication platforms.
