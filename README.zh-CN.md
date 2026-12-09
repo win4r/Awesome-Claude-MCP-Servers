@@ -103,7 +103,7 @@
 - [@modelcontextprotocol/server-everything](https://github.com/modelcontextprotocol/servers/tree/main/src/everything) 📱 🏠 - 全面的 MCP 功能测试
 - [calclavia/mcp-obsidian](https://github.com/calclavia/mcp-obsidian) 📱 🏠 - Obsidian 知识库集成
 - [rusiaaman/wcgw](https://github.com/rusiaaman/wcgw/blob/main/src/wcgw/client/mcp_server/Readme.md) 🐍 🏠 - Shell 执行和计算机控制
-- [UnHideA Wall Street Research](https://unhidea.com/en/mcp) ☁️ - 远程 Streamable HTTP & OAuth 2.0 MCP 服务器，提供 14 项华尔街股票投研工具：卖方投行简报、跨行公司研究包、目标价/预测历史与时点研报回放
+- [Unhidea Wall Street Research](https://unhidea.com/en/mcp) ☁️ - 远程 Streamable HTTP & OAuth 2.0 MCP 服务器，提供 14 项华尔街股票投研工具：卖方投行简报、跨行公司研究包、目标价/预测历史与时点研报回放
 
 ## 社区资源
 
