@@ -93,6 +93,8 @@ Track application performance and errors.
 ### Frameworks 🛠️
 Tools for building and extending MCP capabilities.
 
+- [OLEG x402 Security & DevTools](https://x402.fored.id) 🌐 - Remote Streamable HTTP MCP server (`https://x402.fored.id/mcp`) with 250+ live DNS/TLS, HTTP headers, OpenAPI, Dockerfile, Solidity, and supply-chain audit tools via Base USDC x402.
+
 - [Genkit MCP](https://github.com/firebase/genkit/tree/main/js/plugins/mcp) 📱 - Integration between Genkit and MCP
 - [@modelcontextprotocol/server-langchain](https://github.com/rectalogic/langchain-mcp) 🐍 - LangChain integration for MCP tools
 - [mark3labs/mcp-go](https://github.com/mark3labs/mcp-go) 🏃 - Go SDK for MCP development
