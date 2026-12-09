@@ -104,7 +104,7 @@ Specialized tools for specific platforms and use cases.
 - [@modelcontextprotocol/server-everything](https://github.com/modelcontextprotocol/servers/tree/main/src/everything) 📱 🏠 - Comprehensive MCP feature testing
 - [calclavia/mcp-obsidian](https://github.com/calclavia/mcp-obsidian) 📱 🏠 - Obsidian vault integration
 - [rusiaaman/wcgw](https://github.com/rusiaaman/wcgw/blob/main/src/wcgw/client/mcp_server/Readme.md) 🐍 🏠 - Shell execution and computer control
-- [UnHideA Wall Street Research](https://unhidea.com/en/mcp) ☁️ - Remote Streamable HTTP & OAuth 2.0 MCP server providing 14 Wall Street equity research tools: sell-side broker briefs, cross-bank company packs, target-price/forecast history, and point-in-time research replay
+- [Unhidea Wall Street Research](https://unhidea.com/en/mcp) ☁️ - Remote Streamable HTTP & OAuth 2.0 MCP server providing 14 Wall Street equity research tools: sell-side broker briefs, cross-bank company packs, target-price/forecast history, and point-in-time research replay
 
 ## Community Resources
 
