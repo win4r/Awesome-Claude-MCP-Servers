@@ -40,6 +40,8 @@ Access real-time web information and specialized search capabilities.
 - [@modelcontextprotocol/server-brave-search](https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search) 📱 ☁️ - Web search via Brave's Search API
 - [ac3xx/mcp-servers-kagi](https://github.com/ac3xx/mcp-servers-kagi) 📱 ☁️ - Integration with Kagi search engine
 - [blazickjp/arxiv-mcp-server](https://github.com/blazickjp/arxiv-mcp-server) 🐍 ☁️ - Research paper search through ArXiv
+- [Tivrin/tivrin-mcp-server](https://github.com/Tivrin/tivrin-mcp-server) 📇 ☁️ - Zero-auth live job search across 500,000+ direct career-site roles across 28 global markets and employer-stated salary benchmarks (`https://tivrin.com/mcp/public`)
+
 
 ### Databases 🗄️
 Query and analyze data while maintaining security.
