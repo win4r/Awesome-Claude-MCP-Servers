@@ -53,6 +53,7 @@ Query and analyze data while maintaining security.
 Maintain context and information across sessions.
 
 - [@modelcontextprotocol/server-memory](https://github.com/modelcontextprotocol/servers/tree/main/src/memory) 📱 🏠 - Knowledge graph-based persistent memory system
+- [ltvspot/library-of-alexandria-mcp](https://github.com/ltvspot/library-of-alexandria-mcp) 📱 ☁️ - Search 200,000+ classic books in 25 languages; free preview of every book
 
 ### Version Control 📊
 Manage code repositories and development workflows.
