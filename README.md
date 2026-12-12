@@ -104,6 +104,7 @@ Specialized tools for specific platforms and use cases.
 - [@modelcontextprotocol/server-everything](https://github.com/modelcontextprotocol/servers/tree/main/src/everything) 📱 🏠 - Comprehensive MCP feature testing
 - [calclavia/mcp-obsidian](https://github.com/calclavia/mcp-obsidian) 📱 🏠 - Obsidian vault integration
 - [rusiaaman/wcgw](https://github.com/rusiaaman/wcgw/blob/main/src/wcgw/client/mcp_server/Readme.md) 🐍 🏠 - Shell execution and computer control
+- [FlicLabs/mcpmails-mcp](https://github.com/FlicLabs/mcpmails-mcp) 🏆 ☁️ - Remote Streamable HTTP MCP server (`https://mcpmails.com/mcp`, 85+ tools) for real physical USPS mail (postcards, First-Class letters, Certified Mail + Electronic Return Receipt, checks, bulk CSV, EDDM drops) and bare-metal custom-domain email fleets with Stripe Checkout or HTTP x402 Base USDC
 
 ## Community Resources
 
