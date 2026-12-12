@@ -53,6 +53,7 @@ Query and analyze data while maintaining security.
 Maintain context and information across sessions.
 
 - [@modelcontextprotocol/server-memory](https://github.com/modelcontextprotocol/servers/tree/main/src/memory) 📱 🏠 - Knowledge graph-based persistent memory system
+- [gomez5757/certeza](https://github.com/gomez5757/certeza) 🐍 🏠 - Local-first, abstention-first project memory in plain Markdown, append-only JSONL and SQLite FTS5 (0 mandatory dependencies, 221-token stdio MCP server)
 
 ### Version Control 📊
 Manage code repositories and development workflows.
