@@ -53,6 +53,7 @@ Query and analyze data while maintaining security.
 Maintain context and information across sessions.
 
 - [@modelcontextprotocol/server-memory](https://github.com/modelcontextprotocol/servers/tree/main/src/memory) 📱 🏠 - Knowledge graph-based persistent memory system
+- [awehq/awe-mcp](https://github.com/awehq/awe-mcp) 🏆 ☁️ - Personal assistant MCP (memory, calendar, mail, files, reminders, browser errands); Streamable HTTP + OAuth at `https://mcp.awe.run/mcp`
 
 ### Version Control 📊
 Manage code repositories and development workflows.
