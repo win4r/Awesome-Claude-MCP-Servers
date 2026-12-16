@@ -70,6 +70,7 @@ Interact with cloud infrastructure services.
 Integrate with team communication platforms.
 
 - [@modelcontextprotocol/server-slack](https://github.com/modelcontextprotocol/servers/tree/main/src/slack) 📱 ☁️ - Slack workspace and channel management
+- [postgale/postgale-mcp](https://github.com/postgale/postgale-mcp) 🏆 ☁️ - Social media publishing, scheduling and WhatsApp Business messaging
 
 ### Browser Automation 🌐
 Access and process web content programmatically.
