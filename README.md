@@ -104,6 +104,7 @@ Specialized tools for specific platforms and use cases.
 - [@modelcontextprotocol/server-everything](https://github.com/modelcontextprotocol/servers/tree/main/src/everything) 📱 🏠 - Comprehensive MCP feature testing
 - [calclavia/mcp-obsidian](https://github.com/calclavia/mcp-obsidian) 📱 🏠 - Obsidian vault integration
 - [rusiaaman/wcgw](https://github.com/rusiaaman/wcgw/blob/main/src/wcgw/client/mcp_server/Readme.md) 🐍 🏠 - Shell execution and computer control
+- [lpm-ai/vodkagta-mcp](https://github.com/lpm-ai/vodkagta-mcp) 📱 🏠 - Local read-only MCP server for VODKA GTA 6 PC hardware compatibility checks, GPU guides, stutter troubleshooting, and frame-time analysis ([guide](https://vodkagta.com/tools/mcp-server)).
 
 ## Community Resources
 
