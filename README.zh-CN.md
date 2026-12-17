@@ -103,6 +103,7 @@
 - [@modelcontextprotocol/server-everything](https://github.com/modelcontextprotocol/servers/tree/main/src/everything) 📱 🏠 - 全面的 MCP 功能测试
 - [calclavia/mcp-obsidian](https://github.com/calclavia/mcp-obsidian) 📱 🏠 - Obsidian 知识库集成
 - [rusiaaman/wcgw](https://github.com/rusiaaman/wcgw/blob/main/src/wcgw/client/mcp_server/Readme.md) 🐍 🏠 - Shell 执行和计算机控制
+- [theguysaccount/giftanalyzer-mcp](https://github.com/theguysaccount/giftanalyzer-mcp) 🏆 ☁️ - 远程 AI 礼物推荐 MCP 与 HTTP x402 服务器（`https://giftanalyzer.com/mcp`），分析公开社交主页并在预算和配送截止日期内精选 eBay、Etsy、Amazon 和 Open Library 的可购礼物（5 个免费工具 + 3 个付费 AI 工具；[文档](https://giftanalyzer.com/mcp-server)）
 
 ## 社区资源
 
