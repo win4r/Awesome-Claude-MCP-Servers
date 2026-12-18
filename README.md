@@ -76,6 +76,7 @@ Access and process web content programmatically.
 
 - [@modelcontextprotocol/server-puppeteer](https://github.com/modelcontextprotocol/servers/tree/main/src/puppeteer) 📱 🏠 - Web automation and scraping
 - [@modelcontextprotocol/server-youtube](https://github.com/kimtaeyoon83/mcp-server-youtube-transcript) 📱 ☁️ - YouTube subtitle extraction
+- [quality-network/finedata-mcp](https://github.com/quality-network/finedata-mcp) 📱 ☁️ - Official FineData MCP server for web scraping, JS rendering, anti-bot bypass, async/batch jobs, and Google SERP search.
 
 ### Location Services 🗺️
 Access geographic and mapping data.
