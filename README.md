@@ -104,6 +104,7 @@ Specialized tools for specific platforms and use cases.
 - [@modelcontextprotocol/server-everything](https://github.com/modelcontextprotocol/servers/tree/main/src/everything) 📱 🏠 - Comprehensive MCP feature testing
 - [calclavia/mcp-obsidian](https://github.com/calclavia/mcp-obsidian) 📱 🏠 - Obsidian vault integration
 - [rusiaaman/wcgw](https://github.com/rusiaaman/wcgw/blob/main/src/wcgw/client/mcp_server/Readme.md) 🐍 🏠 - Shell execution and computer control
+- [yinghang815-create/incodesk-mcp](https://github.com/yinghang815-create/incodesk-mcp) 📱 ☁️ - Remote Streamable HTTP (`https://incodesk.com/api/mcp`) and stdio MCP server for international trade compliance: 18-digit China USCC supplier verification, 6-digit WCO HS tariff lookup, and DDP/CIF/FOB landed-cost modeling (by [ChinaBrandPath](https://tools.chinabrandpath.com/)).
 
 ## Community Resources
 
