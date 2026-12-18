@@ -103,6 +103,7 @@
 - [@modelcontextprotocol/server-everything](https://github.com/modelcontextprotocol/servers/tree/main/src/everything) 📱 🏠 - 全面的 MCP 功能测试
 - [calclavia/mcp-obsidian](https://github.com/calclavia/mcp-obsidian) 📱 🏠 - Obsidian 知识库集成
 - [rusiaaman/wcgw](https://github.com/rusiaaman/wcgw/blob/main/src/wcgw/client/mcp_server/Readme.md) 🐍 🏠 - Shell 执行和计算机控制
+- [yinghang815-create/incodesk-mcp](https://github.com/yinghang815-create/incodesk-mcp) 📱 ☁️ - 跨境外贸与合规 MCP 服务器（支持 `https://incodesk.com/api/mcp` 远程 Streamable HTTP 与本地 stdio）：提供中国 18 位统一社会信用代码（USCC）主体核验、WCO 6 位 HS 税则速查与 DDP/CIF/FOB 到岸成本测算（[ChinaBrandPath](https://tools.chinabrandpath.com/) 开源）。
 
 ## 社区资源
 
