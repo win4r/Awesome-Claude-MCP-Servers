@@ -70,6 +70,7 @@ Interact with cloud infrastructure services.
 Integrate with team communication platforms.
 
 - [@modelcontextprotocol/server-slack](https://github.com/modelcontextprotocol/servers/tree/main/src/slack) 📱 ☁️ - Slack workspace and channel management
+- [traxy](https://github.com/traxy-ai/traxy-plugin) ☁️ - AI GTM engine for B2B teams (`https://api.traxy.ai/api/v1/mcp`, OAuth) for B2B lead discovery, ICP prospecting, and LinkedIn and email outbound
 
 ### Browser Automation 🌐
 Access and process web content programmatically.
