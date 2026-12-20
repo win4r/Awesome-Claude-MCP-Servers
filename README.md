@@ -70,6 +70,7 @@ Interact with cloud infrastructure services.
 Integrate with team communication platforms.
 
 - [@modelcontextprotocol/server-slack](https://github.com/modelcontextprotocol/servers/tree/main/src/slack) 📱 ☁️ - Slack workspace and channel management
+- [LinkedCamp MCP](https://docs.linkedcamp.com/mcp/overview) 🏆 ☁️ - Official hosted remote MCP server for LinkedIn and email outreach: campaigns, sequences, leads, unified inbox and analytics
 
 ### Browser Automation 🌐
 Access and process web content programmatically.
