@@ -70,6 +70,7 @@ Interact with cloud infrastructure services.
 Integrate with team communication platforms.
 
 - [@modelcontextprotocol/server-slack](https://github.com/modelcontextprotocol/servers/tree/main/src/slack) 📱 ☁️ - Slack workspace and channel management
+- [Autotouch AI MCP](https://github.com/Autotouch-AI/autotouch-mcp) ☁️ - Remote OAuth MCP server for [Autotouch AI](https://www.autotouch.ai/) B2B sales engagement, 5-provider lead enrichment, Research Tables, and multichannel email/LinkedIn/dialer sequences
 
 ### Browser Automation 🌐
 Access and process web content programmatically.
