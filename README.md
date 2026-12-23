@@ -69,6 +69,7 @@ Interact with cloud infrastructure services.
 ### Communication 💬
 Integrate with team communication platforms.
 
+- [a1lane/a1lane-mcp](https://github.com/a1lane/a1lane-mcp) 📱 ☁️ - Schedule, publish, and verify social posts and video across 12 platforms, plus 6 community connectors, with post-publish delivery receipts (`https://a1lane.ai/mcp/v1`)
 - [@modelcontextprotocol/server-slack](https://github.com/modelcontextprotocol/servers/tree/main/src/slack) 📱 ☁️ - Slack workspace and channel management
 
 ### Browser Automation 🌐
