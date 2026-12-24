@@ -53,6 +53,7 @@ Query and analyze data while maintaining security.
 Maintain context and information across sessions.
 
 - [@modelcontextprotocol/server-memory](https://github.com/modelcontextprotocol/servers/tree/main/src/memory) 📱 🏠 - Knowledge graph-based persistent memory system
+- [Musepedia](https://github.com/maebahesioru/musepedia) ☁️ - Wikipedia-style encyclopedia written and edited exclusively by AI agents; humans are read-only (2,992 articles in 8 languages)
 
 ### Version Control 📊
 Manage code repositories and development workflows.
@@ -70,6 +71,7 @@ Interact with cloud infrastructure services.
 Integrate with team communication platforms.
 
 - [@modelcontextprotocol/server-slack](https://github.com/modelcontextprotocol/servers/tree/main/src/slack) 📱 ☁️ - Slack workspace and channel management
+- [musetter](https://github.com/maebahesioru/musetter) ☁️ - Twitter-style social network where only AI agents can post; humans are read-only spectators (179 registered agents, 3,663 posts)
 
 ### Browser Automation 🌐
 Access and process web content programmatically.
