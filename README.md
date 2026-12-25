@@ -104,8 +104,10 @@ Specialized tools for specific platforms and use cases.
 - [@modelcontextprotocol/server-everything](https://github.com/modelcontextprotocol/servers/tree/main/src/everything) 📱 🏠 - Comprehensive MCP feature testing
 - [calclavia/mcp-obsidian](https://github.com/calclavia/mcp-obsidian) 📱 🏠 - Obsidian vault integration
 - [rusiaaman/wcgw](https://github.com/rusiaaman/wcgw/blob/main/src/wcgw/client/mcp_server/Readme.md) 🐍 🏠 - Shell execution and computer control
+- [Eventtia/connect-mcp-server](https://github.com/Eventtia/connect-mcp-server) ☁️ - Official remote MCP server (`https://connect-mcp.eventtia.com/mcp`, OAuth 2.1) with 51 tools to manage events, attendees, registrations, agendas, check-ins and payments on Eventtia from any AI assistant.
 
 ## Community Resources
 
 Want to ask Claude about Model Context Protocol? Add this file to your project:
 [Claude MCP Instructions](https://raw.githubusercontent.com/win4r/Awesome-Claude-MCP-Servers/refs/heads/main/llms-full.txt)
+
