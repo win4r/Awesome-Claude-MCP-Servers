@@ -87,6 +87,7 @@ Track application performance and errors.
 
 - [@modelcontextprotocol/server-sentry](https://github.com/modelcontextprotocol/servers/tree/main/src/sentry) 🐍 ☁️ - Error tracking via Sentry.io
 - [@modelcontextprotocol/server-raygun](https://github.com/MindscapeHQ/mcp-server-raygun) 📱 ☁️ - Crash reporting through Raygun
+- [NeoMundi Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp) — MCP server for requesting measurements of AI answers and reading the available signals and provenance from Claude-compatible MCP clients. Requires a NeoMundi API key.
 
 ## Development Tools
 
