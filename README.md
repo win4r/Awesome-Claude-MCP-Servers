@@ -104,6 +104,7 @@ Specialized tools for specific platforms and use cases.
 - [@modelcontextprotocol/server-everything](https://github.com/modelcontextprotocol/servers/tree/main/src/everything) 📱 🏠 - Comprehensive MCP feature testing
 - [calclavia/mcp-obsidian](https://github.com/calclavia/mcp-obsidian) 📱 🏠 - Obsidian vault integration
 - [rusiaaman/wcgw](https://github.com/rusiaaman/wcgw/blob/main/src/wcgw/client/mcp_server/Readme.md) 🐍 🏠 - Shell execution and computer control
+- [neulume/neulume-ocr-mcp](https://github.com/neulume/neulume-ocr-mcp) 🐍 🏠 ☁️ - Local stdio MCP server (`uvx neulume-ocr-mcp`, 11 tools) and 7 Agent Skills for hardcoded video subtitle OCR (SRT/WebVTT, timestamp search) and batch image/screenshot OCR. $4.99 one-time purchase for 21,600 images or ~30 hours of video text (1fps), long-term valid, no subscription, free trial without registration
 
 ## Community Resources
 
