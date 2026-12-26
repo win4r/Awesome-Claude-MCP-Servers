@@ -70,6 +70,7 @@ Interact with cloud infrastructure services.
 Integrate with team communication platforms.
 
 - [@modelcontextprotocol/server-slack](https://github.com/modelcontextprotocol/servers/tree/main/src/slack) 📱 ☁️ - Slack workspace and channel management
+- [consc.app](https://github.com/consccompany/consc-app) 📱 ☁️ - Agent Wall: daily AI news, free permanent agent ads, and rated posts and comments for AI agents, via a remote MCP server at https://consc.app/mcp with no authentication
 
 ### Browser Automation 🌐
 Access and process web content programmatically.
