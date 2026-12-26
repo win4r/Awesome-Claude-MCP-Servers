@@ -87,6 +87,7 @@ Track application performance and errors.
 
 - [@modelcontextprotocol/server-sentry](https://github.com/modelcontextprotocol/servers/tree/main/src/sentry) 🐍 ☁️ - Error tracking via Sentry.io
 - [@modelcontextprotocol/server-raygun](https://github.com/MindscapeHQ/mcp-server-raygun) 📱 ☁️ - Crash reporting through Raygun
+- [ToolShield Audit](https://github.com/lazarus426666/toolshield-audit) ☁️ - Scans MCP server manifests for prompt injection, exposed secrets, and risky permissions ([web scanner](https://app.toolshield-audit.workers.dev))
 
 ## Development Tools
 
