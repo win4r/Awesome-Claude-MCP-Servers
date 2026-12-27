@@ -40,6 +40,7 @@ Access real-time web information and specialized search capabilities.
 - [@modelcontextprotocol/server-brave-search](https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search) 📱 ☁️ - Web search via Brave's Search API
 - [ac3xx/mcp-servers-kagi](https://github.com/ac3xx/mcp-servers-kagi) 📱 ☁️ - Integration with Kagi search engine
 - [blazickjp/arxiv-mcp-server](https://github.com/blazickjp/arxiv-mcp-server) 🐍 ☁️ - Research paper search through ArXiv
+- **[IPtorch](https://iptorch.com/free-patent-search-connector)** - Free remote MCP server (`https://iptorch.com/mcp/open`, `npx -y iptorch-mcp`) for prior-art search across 7.2M combined US utility grants (1976+) and EP publications (1978+) in mechanical fields.
 
 ### Databases 🗄️
 Query and analyze data while maintaining security.
