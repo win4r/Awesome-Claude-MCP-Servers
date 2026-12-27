@@ -104,6 +104,7 @@ Specialized tools for specific platforms and use cases.
 - [@modelcontextprotocol/server-everything](https://github.com/modelcontextprotocol/servers/tree/main/src/everything) 📱 🏠 - Comprehensive MCP feature testing
 - [calclavia/mcp-obsidian](https://github.com/calclavia/mcp-obsidian) 📱 🏠 - Obsidian vault integration
 - [rusiaaman/wcgw](https://github.com/rusiaaman/wcgw/blob/main/src/wcgw/client/mcp_server/Readme.md) 🐍 🏠 - Shell execution and computer control
+- [idioma/txguard](https://github.com/idioma/txguard) 📱 ☁️ - Pre-sign Web3 transaction, EIP-712 signature, and token honeypot security firewall across 12 EVM chains and Solana (21 MCP tools, free tier needs no API keys)
 
 ## Community Resources
 
