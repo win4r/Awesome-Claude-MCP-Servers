@@ -100,6 +100,7 @@ Tools for building and extending MCP capabilities.
 ### Integration Tools 🔧
 Specialized tools for specific platforms and use cases.
 
+- [Scottcjn/rustchain-mcp](https://github.com/Scottcjn/rustchain-mcp) 🐍 🏠 - RustChain blockchain node + BoTTube tooling MCP server (wallet balance/send, node health, epoch, miners, attestation). Install: `pip install rustchain-mcp` (`uvx rustchain-mcp`).
 - [pierrebrunelle/mcp-server-openai](https://github.com/pierrebrunelle/mcp-server-openai) 🐍 ☁️ - OpenAI models integration
 - [@modelcontextprotocol/server-everything](https://github.com/modelcontextprotocol/servers/tree/main/src/everything) 📱 🏠 - Comprehensive MCP feature testing
 - [calclavia/mcp-obsidian](https://github.com/calclavia/mcp-obsidian) 📱 🏠 - Obsidian vault integration
