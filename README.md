@@ -85,6 +85,7 @@ Access geographic and mapping data.
 ### Monitoring 📈
 Track application performance and errors.
 
+- [plindacom/plinda-mcp](https://github.com/plindacom/plinda-mcp) 🏆 ☁️ - AI Visibility (GEO/AEO) monitoring across 9 AI engines (ChatGPT, Claude, Gemini, Perplexity, Copilot, Grok, Meta AI, Google AI Overviews, Google AI Mode). Remote Streamable HTTP MCP at `https://app.plinda.com/mcp` (59 tools, OAuth 2.1).
 - [@modelcontextprotocol/server-sentry](https://github.com/modelcontextprotocol/servers/tree/main/src/sentry) 🐍 ☁️ - Error tracking via Sentry.io
 - [@modelcontextprotocol/server-raygun](https://github.com/MindscapeHQ/mcp-server-raygun) 📱 ☁️ - Crash reporting through Raygun
 
