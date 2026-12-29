@@ -64,6 +64,7 @@ Manage code repositories and development workflows.
 ### Cloud Integration ☁️
 Interact with cloud infrastructure services.
 
+- [RankInPublic MCP](https://github.com/sonnet35/rankinpublic-agents) ☁️ - Zero-auth remote MCP server (`https://rankinpublic.xyz/api/mcp`) to submit SaaS/AI products and earn a permanent DR 55 dofollow backlink
 - [Cloudflare MCP Server](https://github.com/cloudflare/mcp-server-cloudflare) 🏆 📱 ☁️ - Access to Cloudflare services including Workers and KV
 
 ### Communication 💬
