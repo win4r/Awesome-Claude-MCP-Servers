@@ -103,6 +103,7 @@
 - [@modelcontextprotocol/server-everything](https://github.com/modelcontextprotocol/servers/tree/main/src/everything) 📱 🏠 - 全面的 MCP 功能测试
 - [calclavia/mcp-obsidian](https://github.com/calclavia/mcp-obsidian) 📱 🏠 - Obsidian 知识库集成
 - [rusiaaman/wcgw](https://github.com/rusiaaman/wcgw/blob/main/src/wcgw/client/mcp_server/Readme.md) 🐍 🏠 - Shell 执行和计算机控制
+- [ChargebackDesk](https://thechargebackdesk.com/assistants/mcp) 🏆 ☁️ - Stripe 拒付（Chargeback）与争议处理工作流：查看争议、收集自有记录证据并审阅回复摘要
 
 ## 社区资源
 
