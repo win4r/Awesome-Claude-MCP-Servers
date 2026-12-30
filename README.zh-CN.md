@@ -39,6 +39,7 @@
 - [@modelcontextprotocol/server-brave-search](https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search) 📱 ☁️ - 通过 Brave 搜索 API 进行网络搜索
 - [ac3xx/mcp-servers-kagi](https://github.com/ac3xx/mcp-servers-kagi) 📱 ☁️ - Kagi 搜索引擎集成
 - [blazickjp/arxiv-mcp-server](https://github.com/blazickjp/arxiv-mcp-server) 🐍 ☁️ - 通过 ArXiv 搜索研究论文
+- [robertkeus/altworthy-mcp](https://github.com/robertkeus/altworthy-mcp) 🏆 ☁️ - 查找大型科技公司旗下应用的替代品，比较产品归属、价格和许可证，并查看标有日期的信息来源。免费查询，无需 API 密钥。
 
 ### 数据库 🗄️
 在保持安全的同时查询和分析数据。
