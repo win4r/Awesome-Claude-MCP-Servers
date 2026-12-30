@@ -104,6 +104,7 @@ Specialized tools for specific platforms and use cases.
 - [@modelcontextprotocol/server-everything](https://github.com/modelcontextprotocol/servers/tree/main/src/everything) 📱 🏠 - Comprehensive MCP feature testing
 - [calclavia/mcp-obsidian](https://github.com/calclavia/mcp-obsidian) 📱 🏠 - Obsidian vault integration
 - [rusiaaman/wcgw](https://github.com/rusiaaman/wcgw/blob/main/src/wcgw/client/mcp_server/Readme.md) 🐍 🏠 - Shell execution and computer control
+- [AllowOnly](https://www.allowonly.com) ☁️ - Remote MCP privacy gateway connecting everyday apps (Gmail, Google Calendar, Drive, GitHub, Slack, Notion, and more) over Streamable HTTP (`https://www.allowonly.com/mcp`) with OAuth 2.0 (PKCE S256 / DCR), scoped permissions, and outbound privacy filtering ([manifests](https://github.com/subhahu2/allowonly-plugin)).
 
 ## Community Resources
 
