@@ -53,6 +53,7 @@ Query and analyze data while maintaining security.
 Maintain context and information across sessions.
 
 - [@modelcontextprotocol/server-memory](https://github.com/modelcontextprotocol/servers/tree/main/src/memory) 📱 🏠 - Knowledge graph-based persistent memory system
+- [Linnex](https://linnex.io/documentation/en/mcp/) 🏆 ☁️ - Search company documents and recall project decisions via Streamable HTTP with OAuth
 
 ### Version Control 📊
 Manage code repositories and development workflows.
