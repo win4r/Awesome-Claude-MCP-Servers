@@ -104,6 +104,7 @@ Specialized tools for specific platforms and use cases.
 - [@modelcontextprotocol/server-everything](https://github.com/modelcontextprotocol/servers/tree/main/src/everything) 📱 🏠 - Comprehensive MCP feature testing
 - [calclavia/mcp-obsidian](https://github.com/calclavia/mcp-obsidian) 📱 🏠 - Obsidian vault integration
 - [rusiaaman/wcgw](https://github.com/rusiaaman/wcgw/blob/main/src/wcgw/client/mcp_server/Readme.md) 🐍 🏠 - Shell execution and computer control
+- [gastom1987-prog/WareRushAI-Public](https://github.com/gastom1987-prog/WareRushAI-Public) ☁️ - Official OAuth 2.1 remote MCP (`com.warerushai/warerushai`) for 60+ European parcel carriers, <200ms WMS, 30+ webshops, 165 Mirakl marketplaces, and 0% GMV commission B2B wholesale
 
 ## Community Resources
 
