@@ -105,6 +105,8 @@ Specialized tools for specific platforms and use cases.
 - [calclavia/mcp-obsidian](https://github.com/calclavia/mcp-obsidian) 📱 🏠 - Obsidian vault integration
 - [rusiaaman/wcgw](https://github.com/rusiaaman/wcgw/blob/main/src/wcgw/client/mcp_server/Readme.md) 🐍 🏠 - Shell execution and computer control
 
+- [WHONOTDESIGNIT/ishine-b2b-mcp](https://github.com/WHONOTDESIGNIT/ishine-b2b-mcp) 📱 ☁️ - Hosted remote MCP for iShine IPL and LED beauty devices: catalogue specs, MOQ, order terms and certification scope per model
+
 ## Community Resources
 
 Want to ask Claude about Model Context Protocol? Add this file to your project:

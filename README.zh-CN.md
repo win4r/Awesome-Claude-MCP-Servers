@@ -104,6 +104,8 @@
 - [calclavia/mcp-obsidian](https://github.com/calclavia/mcp-obsidian) 📱 🏠 - Obsidian 知识库集成
 - [rusiaaman/wcgw](https://github.com/rusiaaman/wcgw/blob/main/src/wcgw/client/mcp_server/Readme.md) 🐍 🏠 - Shell 执行和计算机控制
 
+- [WHONOTDESIGNIT/ishine-b2b-mcp](https://github.com/WHONOTDESIGNIT/ishine-b2b-mcp) 📱 ☁️ - iShine IPL 与 LED 美容设备官方托管 MCP：产品目录规格、MOQ、订单条款与逐型号认证范围
+
 ## 社区资源
 
 想要向 Claude 询问模型上下文协议？将此文件添加到您的项目中：
