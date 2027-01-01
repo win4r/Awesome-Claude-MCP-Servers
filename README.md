@@ -101,6 +101,7 @@ Tools for building and extending MCP capabilities.
 Specialized tools for specific platforms and use cases.
 
 - [pierrebrunelle/mcp-server-openai](https://github.com/pierrebrunelle/mcp-server-openai) 🐍 ☁️ - OpenAI models integration
+- [KOLAYDER69/veselo-ai](https://github.com/KOLAYDER69/veselo-ai) 📇 ☁️ - Remote OAuth 2.1 MCP server (`https://veselo.ai/mcp`) providing 13 multimodal AI tools (video, image, TTS, STT, rerank, and 306+ LLMs) for Claude, Claude Code, Cursor, and OpenCode
 - [@modelcontextprotocol/server-everything](https://github.com/modelcontextprotocol/servers/tree/main/src/everything) 📱 🏠 - Comprehensive MCP feature testing
 - [calclavia/mcp-obsidian](https://github.com/calclavia/mcp-obsidian) 📱 🏠 - Obsidian vault integration
 - [rusiaaman/wcgw](https://github.com/rusiaaman/wcgw/blob/main/src/wcgw/client/mcp_server/Readme.md) 🐍 🏠 - Shell execution and computer control
